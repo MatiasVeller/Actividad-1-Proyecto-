@@ -12,55 +12,93 @@
   <header class="encabezado">
     <div class="contenedor">
       <p class="marca">Mascotas Perdidas</p>
+
       <h1>Ayudemos a encontrarlas</h1>
+
       <p class="bajada">
         Información de mascotas perdidas y un canal simple para aportar datos.
       </p>
     </div>
   </header>
 
+
   <nav class="navegacion" aria-label="Navegación principal">
     <div class="contenedor nav-interno">
-      <a href="#contacto">Información de contacto</a>
-      <a href="#responsable">Información de quien mantiene el sitio</a>
-      <a href="#mascotas">Listado de mascotas perdidas</a>
+
+      <a href="#contacto">
+        Información de contacto
+      </a>
+
+      <a href="#responsable">
+        Información de quien mantiene el sitio
+      </a>
+
+      <a href="#mascotas">
+        Listado de mascotas perdidas
+      </a>
+
     </div>
   </nav>
 
+
   <main>
 
+    <!-- MASCOTAS -->
+
     <section id="mascotas" class="seccion mascotas-seccion">
+
       <div class="contenedor">
 
         <header class="seccion-cabecera">
+
           <p class="etiqueta">Listado</p>
+
           <h2>Mascotas perdidas</h2>
+
           <p>
             Seleccioná una categoría para consultar únicamente los animales
             correspondientes.
           </p>
+
         </header>
 
-        <div class="selector-categorias" aria-label="Elegir categoría">
 
-          <input
-            type="radio"
-            name="categoria"
-            id="mostrar-perros"
-            checked
-          >
+        <!--
+          Los radio buttons deben estar fuera del selector
+          para poder utilizar los selectores hermanos de CSS.
+        -->
 
-          <label for="mostrar-perros">Perros</label>
+        <input
+          class="control-categoria"
+          type="radio"
+          name="categoria"
+          id="mostrar-perros"
+          checked
+        >
 
-          <input
-            type="radio"
-            name="categoria"
-            id="mostrar-gatos"
-          >
+        <input
+          class="control-categoria"
+          type="radio"
+          name="categoria"
+          id="mostrar-gatos"
+        >
 
-          <label for="mostrar-gatos">Gatos</label>
+
+        <div
+          class="selector-categorias"
+          aria-label="Elegir categoría"
+        >
+
+          <label for="mostrar-perros">
+            Perros
+          </label>
+
+          <label for="mostrar-gatos">
+            Gatos
+          </label>
 
         </div>
+
 
         <!-- PERROS -->
 
@@ -69,9 +107,15 @@
           aria-labelledby="titulo-perros"
         >
 
-          <h3 id="titulo-perros">Perros</h3>
+          <h3 id="titulo-perros">
+            Perros
+          </h3>
+
 
           <div class="grid-mascotas">
+
+
+            <!-- LUNA -->
 
             <article class="tarjeta">
 
@@ -102,11 +146,13 @@
             </article>
 
 
+            <!-- ROCKY -->
+
             <article class="tarjeta">
 
               <img
                 src="imagenes/rocky.png"
-                alt="Max, perro labrador de pelaje dorado"
+                alt="Rocky, perro labrador de pelaje dorado"
               >
 
               <div class="tarjeta-contenido">
@@ -131,11 +177,13 @@
             </article>
 
 
+            <!-- TOBY -->
+
             <article class="tarjeta">
 
               <img
                 src="imagenes/toby.png"
-                alt="Rocco, perro pequeño negro con pecho blanco"
+                alt="Toby, perro pequeño negro con pecho blanco"
               >
 
               <div class="tarjeta-contenido">
@@ -171,15 +219,21 @@
           aria-labelledby="titulo-gatos"
         >
 
-          <h3 id="titulo-gatos">Gatos</h3>
+          <h3 id="titulo-gatos">
+            Gatos
+          </h3>
+
 
           <div class="grid-mascotas">
+
+
+            <!-- MISHI -->
 
             <article class="tarjeta">
 
               <img
                 src="imagenes/mishi.png"
-                alt="Milo, gato atigrado gris de ojos verdes"
+                alt="Mishi, gato atigrado gris de ojos verdes"
               >
 
               <div class="tarjeta-contenido">
@@ -204,11 +258,13 @@
             </article>
 
 
+            <!-- TIGRE -->
+
             <article class="tarjeta">
 
               <img
                 src="imagenes/tigre.png"
-                alt="Nala, gata tricolor pequeña"
+                alt="Tigre, gata tricolor pequeña"
               >
 
               <div class="tarjeta-contenido">
@@ -233,11 +289,13 @@
             </article>
 
 
+            <!-- NUBE -->
+
             <article class="tarjeta">
 
               <img
-                src="imagenes/gato_simba.svg"
-                alt="Simba, gato naranja de ojos ámbar"
+                src="imagenes/nube.png"
+                alt="Nube, gato naranja de ojos ámbar"
               >
 
               <div class="tarjeta-contenido">
@@ -266,30 +324,46 @@
         </section>
 
       </div>
+
     </section>
 
 
     <!-- CONTACTO -->
 
-    <section id="contacto" class="seccion seccion-alterna">
+    <section
+      id="contacto"
+      class="seccion seccion-alterna"
+    >
 
       <div class="contenedor contenido-limitado">
 
         <header class="seccion-cabecera">
-          <p class="etiqueta">Contacto</p>
 
-          <h2>Información de contacto</h2>
+          <p class="etiqueta">
+            Contacto
+          </p>
+
+          <h2>
+            Información de contacto
+          </h2>
 
           <p>
             Si reconocés una mascota o tenés información útil,
             podés enviar un mensaje.
           </p>
+
         </header>
 
 
-        <form class="formulario" action="#" method="post">
+        <form
+          class="formulario"
+          action="#"
+          method="post"
+        >
 
-          <label for="nombre">Nombre</label>
+          <label for="nombre">
+            Nombre
+          </label>
 
           <input
             type="text"
@@ -299,7 +373,9 @@
           >
 
 
-          <label for="email">Email</label>
+          <label for="email">
+            Email
+          </label>
 
           <input
             type="email"
@@ -309,7 +385,9 @@
           >
 
 
-          <label for="mensaje">Mensaje</label>
+          <label for="mensaje">
+            Mensaje
+          </label>
 
           <textarea
             id="mensaje"
@@ -332,15 +410,22 @@
 
     <!-- RESPONSABLE -->
 
-    <section id="responsable" class="seccion">
+    <section
+      id="responsable"
+      class="seccion"
+    >
 
       <div class="contenedor contenido-limitado">
 
         <header class="seccion-cabecera">
 
-          <p class="etiqueta">Responsable</p>
+          <p class="etiqueta">
+            Responsable
+          </p>
 
-          <h2>Información de quien mantiene el sitio</h2>
+          <h2>
+            Información de quien mantiene el sitio
+          </h2>
 
         </header>
 

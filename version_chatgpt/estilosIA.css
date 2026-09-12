@@ -10,13 +10,16 @@
   --sombra: 0 10px 30px rgba(15, 23, 42, 0.08);
 }
 
+
 * {
   box-sizing: border-box;
 }
 
+
 html {
   scroll-behavior: smooth;
 }
+
 
 body {
   margin: 0;
@@ -25,6 +28,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
 }
+
 
 .contenedor {
   width: min(1120px, calc(100% - 32px));
@@ -40,6 +44,7 @@ body {
   text-align: center;
 }
 
+
 .marca,
 .etiqueta {
   margin: 0 0 8px;
@@ -50,11 +55,13 @@ body {
   text-transform: uppercase;
 }
 
+
 .encabezado h1 {
   margin: 0;
   font-size: clamp(2rem, 5vw, 3.5rem);
   line-height: 1.1;
 }
+
 
 .bajada {
   max-width: 650px;
@@ -73,12 +80,14 @@ body {
   border-bottom: 1px solid var(--borde);
 }
 
+
 .nav-interno {
   display: flex;
   justify-content: center;
   gap: 8px;
   flex-wrap: wrap;
 }
+
 
 .navegacion a {
   display: block;
@@ -88,6 +97,7 @@ body {
   font-weight: 700;
   text-decoration: none;
 }
+
 
 .navegacion a:hover,
 .navegacion a:focus-visible {
@@ -102,22 +112,27 @@ body {
   scroll-margin-top: 70px;
 }
 
+
 .seccion-alterna {
   background: #f1f5f9;
 }
+
 
 .contenido-limitado {
   max-width: 760px;
 }
 
+
 .seccion-cabecera {
   margin-bottom: 32px;
 }
+
 
 .seccion-cabecera h2 {
   margin: 0 0 10px;
   font-size: clamp(1.8rem, 4vw, 2.5rem);
 }
+
 
 .seccion-cabecera > p:last-child {
   margin: 0;
@@ -126,11 +141,19 @@ body {
 
 
 /* SELECTOR DE CATEGORÍA */
+
 /*
-   No hay JavaScript.
-   Los radio buttons controlan qué sección
-   se muestra mediante los selectores CSS.
+   Los radio buttons están ocultos visualmente.
+   Se utilizan para controlar las secciones
+   mediante selectores CSS, sin JavaScript.
 */
+
+.control-categoria {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
 
 .selector-categorias {
   display: flex;
@@ -143,11 +166,6 @@ body {
   box-shadow: var(--sombra);
 }
 
-.selector-categorias input {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
-}
 
 .selector-categorias label {
   min-width: 130px;
@@ -157,8 +175,11 @@ body {
   font-weight: 700;
 }
 
-#mostrar-perros:checked + label,
-#mostrar-gatos:checked + label {
+
+/* Categoría seleccionada */
+
+#mostrar-perros:checked ~ .selector-categorias label[for="mostrar-perros"],
+#mostrar-gatos:checked ~ .selector-categorias label[for="mostrar-gatos"] {
   background: var(--principal);
   color: white;
 }
@@ -166,16 +187,29 @@ body {
 
 /* CATEGORÍAS */
 
+.perros {
+  display: block;
+}
+
+
 .gatos {
   display: none;
 }
 
-#mostrar-gatos:checked ~ .gatos {
-  display: block;
-}
+
+/*
+   Al seleccionar Gatos:
+   - se ocultan los perros
+   - se muestran los gatos
+*/
 
 #mostrar-gatos:checked ~ .perros {
   display: none;
+}
+
+
+#mostrar-gatos:checked ~ .gatos {
+  display: block;
 }
 
 
@@ -187,10 +221,12 @@ body {
   gap: 24px;
 }
 
+
 .grupo-mascotas h3 {
   margin: 0 0 18px;
   font-size: 1.35rem;
 }
+
 
 .tarjeta {
   overflow: hidden;
@@ -211,10 +247,8 @@ body {
   width: 100%;
   height: 220px;
   object-fit: cover;
-
   padding: 10px;
   border: 1px solid var(--borde);
-
   background: var(--superficie);
 }
 
@@ -223,10 +257,12 @@ body {
   padding: 20px;
 }
 
+
 .tarjeta h4 {
   margin: 0 0 8px;
   font-size: 1.3rem;
 }
+
 
 .tarjeta p {
   min-height: 76px;
@@ -240,21 +276,17 @@ body {
 .boton-info,
 .formulario button {
   display: inline-block;
-
   border: 0;
   border-radius: 10px;
-
   padding: 10px 16px;
-
   background: var(--principal);
   color: white;
-
   font: inherit;
   font-weight: 700;
-
   text-decoration: none;
   cursor: pointer;
 }
+
 
 .boton-info:hover,
 .formulario button:hover {
@@ -267,41 +299,38 @@ body {
 .formulario {
   display: grid;
   gap: 10px;
-
   padding: 28px;
-
   border: 1px solid var(--borde);
   border-radius: var(--radio);
-
   background: var(--superficie);
   box-shadow: var(--sombra);
 }
+
 
 .formulario label {
   margin-top: 8px;
   font-weight: 700;
 }
 
+
 .formulario input,
 .formulario textarea {
   width: 100%;
-
   border: 1px solid #cbd5e1;
   border-radius: 10px;
-
   padding: 12px;
-
   color: var(--texto);
   background: white;
-
   font: inherit;
 }
+
 
 .formulario input:focus,
 .formulario textarea:focus {
   outline: 3px solid #ddd6fe;
   border-color: var(--principal);
 }
+
 
 .formulario button {
   margin-top: 12px;
@@ -313,17 +342,17 @@ body {
 
 .responsable {
   padding: 28px;
-
   border: 1px solid var(--borde);
   border-radius: var(--radio);
-
   background: var(--superficie);
   box-shadow: var(--sombra);
 }
 
+
 .responsable p {
   margin: 0 0 12px;
 }
+
 
 .responsable p:last-child {
   margin-bottom: 0;
@@ -335,12 +364,11 @@ body {
 
 .pie {
   padding: 28px 16px;
-
   background: #111827;
   color: #e5e7eb;
-
   text-align: center;
 }
+
 
 .pie p {
   margin: 0;
@@ -355,9 +383,11 @@ body {
     grid-template-columns: 1fr 1fr;
   }
 
+
   .nav-interno {
     justify-content: stretch;
   }
+
 
   .navegacion a {
     flex: 1 1 30%;
@@ -373,31 +403,38 @@ body {
     padding: 48px 0 40px;
   }
 
+
   .seccion {
     padding: 52px 0;
   }
 
+
   .grid-mascotas {
     grid-template-columns: 1fr;
   }
+
 
   .navegacion a {
     flex: 1 1 100%;
     padding: 9px 12px;
   }
 
+
   .selector-categorias {
     width: 100%;
   }
+
 
   .selector-categorias label {
     flex: 1;
     min-width: 0;
   }
 
+
   .tarjeta img {
     height: 240px;
   }
+
 
   .formulario {
     padding: 20px;
