@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mascotas Perdidas La Plata</title>
+  <link rel="stylesheet" href="estilosIA.css">
+</head>
+<body>
+
+  <!-- Inputs ocultos que controlan el filtro de categoría mediante CSS puro -->
+  <input type="radio" name="categoria" id="cat-todas" class="filtro-input" checked>
+  <input type="radio" name="categoria" id="cat-perros" class="filtro-input">
+  <input type="radio" name="categoria" id="cat-gatos" class="filtro-input">
+
+  <header class="cabecera">
+    <div class="cabecera-contenido">
+      <a href="#inicio" class="logo">🐾 Mascotas Perdidas <span>La Plata</span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#listado">Mascotas perdidas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#responsable">Sobre el sitio</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ SECCIÓN PRINCIPAL: LISTADO ============ -->
+    <section id="listado" class="seccion seccion-listado">
+      <a id="inicio"></a>
+      <h1>Ayudanos a encontrarlas</h1>
+      <p class="intro">
+        Estas son las mascotas reportadas como perdidas en la zona. Elegí una categoría para
+        filtrar el listado y hacé clic en “+ Info” para ver la ficha completa en PDF, con los
+        datos de contacto de la familia.
+      </p>
+
+      <!-- Selector de categoría: radio buttons visibles como "pestañas" -->
+      <div class="selector-categoria" role="group" aria-label="Filtrar por categoría">
+        <label for="cat-todas" class="etiqueta-filtro">Todas</label>
+        <label for="cat-perros" class="etiqueta-filtro">🐶 Perros</label>
+        <label for="cat-gatos" class="etiqueta-filtro">🐱 Gatos</label>
+      </div>
+
+      <!-- Grilla de mascotas: cada tarjeta lleva una clase de categoría -->
+      <div class="grilla-mascotas">
+
+        <article class="tarjeta-mascota categoria-perro">
+          <img src="imagenes/luna.png" alt="Luna, perro mestizo marrón perdido" class="foto-mascota">
+          <h2>Luna</h2>
+          <p class="etiqueta-especie">Perro · Mestizo</p>
+          <p class="descripcion-corta">Se perdió en Plaza San Martín. Marrón, con collar rojo, muy sociable.</p>
+          <a href="info/luna.pdf" class="boton-info" target="_blank" rel="noopener">+ Info (PDF)</a>
+        </article>
+
+        <article class="tarjeta-mascota categoria-perro">
+          <img src="imagenes/rocky.png" alt="Rocky, perro labrador mestizo perdido" class="foto-mascota">
+          <h2>Rocky</h2>
+          <p class="etiqueta-especie">Perro · Labrador mestizo</p>
+          <p class="descripcion-corta">Se escapó en Los Hornos durante una tormenta. Negro con manchas blancas.</p>
+          <a href="info/rocky.pdf" class="boton-info" target="_blank" rel="noopener">+ Info (PDF)</a>
+        </article>
+
+        <article class="tarjeta-mascota categoria-perro">
+          <img src="imagenes/toby.png" alt="Toby, perro caniche mestizo perdido" class="foto-mascota">
+          <h2>Toby</h2>
+          <p class="etiqueta-especie">Perro · Caniche mestizo</p>
+          <p class="descripcion-corta">Perdido en el Bosque de La Plata. Blanco, orejas doradas, muy activo.</p>
+          <a href="info/toby.pdf" class="boton-info" target="_blank" rel="noopener">+ Info (PDF)</a>
+        </article>
+
+        <article class="tarjeta-mascota categoria-gato">
+          <img src="imagenes/mishi.png" alt="Mishi, gata gris de ojos verdes perdida" class="foto-mascota">
+          <h2>Mishi</h2>
+          <p class="etiqueta-especie">Gato · Común europeo</p>
+          <p class="descripcion-corta">Se escapó por una ventana en Barrio Norte. Gris, ojos verdes, muy mimosa.</p>
+          <a href="info/mishi.pdf" class="boton-info" target="_blank" rel="noopener">+ Info (PDF)</a>
+        </article>
+
+        <article class="tarjeta-mascota categoria-gato">
+          <img src="imagenes/tigre.png" alt="Tigre, gata siamesa mestiza perdida" class="foto-mascota">
+          <h2>Tigre</h2>
+          <p class="etiqueta-especie">Gato · Siamés mestizo</p>
+          <p class="descripcion-corta">Perdida en Calle 7 y 50. Beige con manchas marrones, gatita joven.</p>
+          <a href="info/tigre.pdf" class="boton-info" target="_blank" rel="noopener">+ Info (PDF)</a>
+        </article>
+
+        <article class="tarjeta-mascota categoria-gato">
+          <img src="imagenes/nube.png" alt="Nube, gato negro perdido" class="foto-mascota">
+          <h2>nube</h2>
+          <p class="etiqueta-especie">Gato · Común europeo</p>
+          <p class="descripcion-corta">Visto por última vez en Meridiano V. Negro, adulto y tranquilo.</p>
+          <a href="info/nube.pdf" class="boton-info" target="_blank" rel="noopener">+ Info (PDF)</a>
+        </article>
+
+      </div>
+
+      <p class="sin-resultados-perros">No hay perros para mostrar en este momento.</p>
+      <p class="sin-resultados-gatos">No hay gatos para mostrar en este momento.</p>
+    </section>
+
+    <!-- ============ SECCIÓN CONTACTO ============ -->
+    <section id="contacto" class="seccion seccion-contacto">
+      <h1>Información de contacto</h1>
+      <p class="intro">
+        ¿Encontraste una mascota o tenés información sobre alguna de las publicadas?
+        Escribinos completando este formulario.
+      </p>
+
+      <form class="formulario-contacto" action="#" method="post">
+        <div class="campo-formulario">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido" required>
+        </div>
+
+        <div class="campo-formulario">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+        </div>
+
+        <div class="campo-formulario">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" placeholder="Contanos qué información tenés..." required></textarea>
+        </div>
+
+        <button type="submit" class="boton-enviar">Enviar mensaje</button>
+      </form>
+    </section>
+
+    <!-- ============ SECCIÓN RESPONSABLE DEL SITIO ============ -->
+    <section id="responsable" class="seccion seccion-responsable">
+      <h1>Sobre el sitio</h1>
+      <div class="tarjeta-responsable">
+        <h2>Responsable del proyecto</h2>
+        <dl class="datos-responsable">
+          <dt>Nombre</dt>
+          <dd>Asociación Vecinal "Patitas de La Plata"</dd>
+
+          <dt>Email</dt>
+          <dd>contacto@patitaslaplata.org</dd>
+
+          <dt>Teléfono</dt>
+          <dd>221-555-0100</dd>
+
+          <dt>Localidad</dt>
+          <dd>La Plata, Buenos Aires, Argentina</dd>
+
+          <dt>Objetivo del sitio</dt>
+          <dd>
+            Este sitio es un espacio comunitario y sin fines de lucro creado para ayudar a
+            reunir a las mascotas perdidas con sus familias. Cualquier vecino puede sumar
+            un aviso escribiendo a través del formulario de contacto.
+          </dd>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie-pagina">
+    <p>&copy; 2026 Mascotas Perdidas La Plata. Sitio comunitario sin fines de lucro.</p>
+  </footer>
+
+</body>
+</html>

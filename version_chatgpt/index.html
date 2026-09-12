@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mascotas Perdidas</title>
+  <link rel="stylesheet" href="estilosIA.css">
+</head>
+
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <p class="marca">Mascotas Perdidas</p>
+      <h1>Ayudemos a encontrarlas</h1>
+      <p class="bajada">
+        Información de mascotas perdidas y un canal simple para aportar datos.
+      </p>
+    </div>
+  </header>
+
+  <nav class="navegacion" aria-label="Navegación principal">
+    <div class="contenedor nav-interno">
+      <a href="#contacto">Información de contacto</a>
+      <a href="#responsable">Información de quien mantiene el sitio</a>
+      <a href="#mascotas">Listado de mascotas perdidas</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="mascotas" class="seccion mascotas-seccion">
+      <div class="contenedor">
+
+        <header class="seccion-cabecera">
+          <p class="etiqueta">Listado</p>
+          <h2>Mascotas perdidas</h2>
+          <p>
+            Seleccioná una categoría para consultar únicamente los animales
+            correspondientes.
+          </p>
+        </header>
+
+        <div class="selector-categorias" aria-label="Elegir categoría">
+
+          <input
+            type="radio"
+            name="categoria"
+            id="mostrar-perros"
+            checked
+          >
+
+          <label for="mostrar-perros">Perros</label>
+
+          <input
+            type="radio"
+            name="categoria"
+            id="mostrar-gatos"
+          >
+
+          <label for="mostrar-gatos">Gatos</label>
+
+        </div>
+
+        <!-- PERROS -->
+
+        <section
+          class="grupo-mascotas perros"
+          aria-labelledby="titulo-perros"
+        >
+
+          <h3 id="titulo-perros">Perros</h3>
+
+          <div class="grid-mascotas">
+
+            <article class="tarjeta">
+
+              <img
+                src="imagenes/luna.png"
+                alt="Luna, perra mestiza marrón y blanca"
+              >
+
+              <div class="tarjeta-contenido">
+
+                <h4>Luna</h4>
+
+                <p>
+                  Perra mediana, marrón y blanca. Vista por última vez
+                  cerca de Plaza Moreno.
+                </p>
+
+                <a
+                  class="boton-info"
+                  href="info/luna.pdf"
+                  target="_blank"
+                >
+                  + Info
+                </a>
+
+              </div>
+
+            </article>
+
+
+            <article class="tarjeta">
+
+              <img
+                src="imagenes/rocky.png"
+                alt="Max, perro labrador de pelaje dorado"
+              >
+
+              <div class="tarjeta-contenido">
+
+                <h4>Rocky</h4>
+
+                <p>
+                  Labrador grande de pelaje dorado.
+                  Última ubicación: Parque Saavedra.
+                </p>
+
+                <a
+                  class="boton-info"
+                  href="info/rocky.pdf"
+                  target="_blank"
+                >
+                  + Info
+                </a>
+
+              </div>
+
+            </article>
+
+
+            <article class="tarjeta">
+
+              <img
+                src="imagenes/toby.png"
+                alt="Rocco, perro pequeño negro con pecho blanco"
+              >
+
+              <div class="tarjeta-contenido">
+
+                <h4>Toby</h4>
+
+                <p>
+                  Perro pequeño, negro y con pecho blanco.
+                  Última zona: Centro.
+                </p>
+
+                <a
+                  class="boton-info"
+                  href="info/toby.pdf"
+                  target="_blank"
+                >
+                  + Info
+                </a>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </section>
+
+
+        <!-- GATOS -->
+
+        <section
+          class="grupo-mascotas gatos"
+          aria-labelledby="titulo-gatos"
+        >
+
+          <h3 id="titulo-gatos">Gatos</h3>
+
+          <div class="grid-mascotas">
+
+            <article class="tarjeta">
+
+              <img
+                src="imagenes/mishi.png"
+                alt="Milo, gato atigrado gris de ojos verdes"
+              >
+
+              <div class="tarjeta-contenido">
+
+                <h4>Mishi</h4>
+
+                <p>
+                  Gato atigrado gris, ojos verdes.
+                  Última zona conocida: Barrio Norte.
+                </p>
+
+                <a
+                  class="boton-info"
+                  href="info/mishi.pdf"
+                  target="_blank"
+                >
+                  + Info
+                </a>
+
+              </div>
+
+            </article>
+
+
+            <article class="tarjeta">
+
+              <img
+                src="imagenes/tigre.png"
+                alt="Nala, gata tricolor pequeña"
+              >
+
+              <div class="tarjeta-contenido">
+
+                <h4>Tigre</h4>
+
+                <p>
+                  Gata tricolor pequeña.
+                  Vista por última vez en la zona de Tolosa.
+                </p>
+
+                <a
+                  class="boton-info"
+                  href="info/tigre.pdf"
+                  target="_blank"
+                >
+                  + Info
+                </a>
+
+              </div>
+
+            </article>
+
+
+            <article class="tarjeta">
+
+              <img
+                src="imagenes/gato_simba.svg"
+                alt="Simba, gato naranja de ojos ámbar"
+              >
+
+              <div class="tarjeta-contenido">
+
+                <h4>Nube</h4>
+
+                <p>
+                  Gato naranja de ojos ámbar.
+                  Última zona conocida: City Bell.
+                </p>
+
+                <a
+                  class="boton-info"
+                  href="info/nube.pdf"
+                  target="_blank"
+                >
+                  + Info
+                </a>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </section>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACTO -->
+
+    <section id="contacto" class="seccion seccion-alterna">
+
+      <div class="contenedor contenido-limitado">
+
+        <header class="seccion-cabecera">
+          <p class="etiqueta">Contacto</p>
+
+          <h2>Información de contacto</h2>
+
+          <p>
+            Si reconocés una mascota o tenés información útil,
+            podés enviar un mensaje.
+          </p>
+        </header>
+
+
+        <form class="formulario" action="#" method="post">
+
+          <label for="nombre">Nombre</label>
+
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            required
+          >
+
+
+          <label for="email">Email</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+          >
+
+
+          <label for="mensaje">Mensaje</label>
+
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="6"
+            required
+          ></textarea>
+
+
+          <button type="submit">
+            Enviar mensaje
+          </button>
+
+        </form>
+
+      </div>
+
+    </section>
+
+
+    <!-- RESPONSABLE -->
+
+    <section id="responsable" class="seccion">
+
+      <div class="contenedor contenido-limitado">
+
+        <header class="seccion-cabecera">
+
+          <p class="etiqueta">Responsable</p>
+
+          <h2>Información de quien mantiene el sitio</h2>
+
+        </header>
+
+
+        <div class="responsable">
+
+          <p>
+            <strong>Responsable:</strong>
+            Equipo Mascotas Perdidas
+          </p>
+
+          <p>
+            <strong>Función:</strong>
+            mantenimiento y actualización del listado.
+          </p>
+
+          <p>
+            <strong>Correo:</strong>
+            contacto@mascotas-perdidas.example
+          </p>
+
+          <p>
+            Este sitio es una demostración estática realizada
+            exclusivamente con HTML y CSS.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer class="pie">
+
+    <p>
+      &copy; 2026 Mascotas Perdidas
+    </p>
+
+  </footer>
+
+</body>
+</html>
